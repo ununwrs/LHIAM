@@ -1,0 +1,23 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Local runtime artifacts
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# IDE and operating-system files
+.vscode/
+.idea/
+
+# Dependencies and generated output
+vendor/
+node_modules/
+dist/
+build/

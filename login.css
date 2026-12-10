@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+.profile-container {
+    max-width: 700px;
+    margin: 30px auto ;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center;
+    height: 375px;
+    margin-bottom: 200px;
+    margin-top: 100px;
+
+}
+
+h1{
+    margin-bottom: 15px;
+    margin-top: 50px;
+}
+
+a{
+    text-decoration: none;
+}
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.profile-form label {
+    font-weight: bold;
+}
+
+.profile-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.profile-form button {
+    padding: 10px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.profile-form button:hover {
+    background: #6a11cb;
+}
+input[type='text']{
+    display: inline;
+}
+.error {
+    text-align: center;
+    color: red;
+}

@@ -1,0 +1,195 @@
+.table-container {
+    margin: 50px auto;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    font-size: 18px;
+    margin: 0px auto ;
+}
+
+thead {
+    background: #350249;
+    color: #D0FF52;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+tr:hover {
+    background: rgba(208, 255, 82, 0.2);
+    transition: 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+td {
+    font-weight: 300;
+}
+
+th {
+    letter-spacing: 1px;
+}
+.table-container a
+{
+    color: #ffffff;
+    height: 700px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+    table {
+        font-size: 16px;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}
+
+
+
+/* Form Container */
+.form-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Form Title */
+.form-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: #D0FF52;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Form Fields */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #D0FF52;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea{
+    width: 95%;
+    padding: 15px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s ease;
+    color: white;
+}
+select {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s ease;
+    color: white;
+
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #D0FF52;
+    color: rgb(0, 0, 0);
+}
+
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: #D0FF52;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #b4e44f;
+}
+
+/* Checkbox & Radio */
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #D0FF52;
+    transform: scale(1.2);
+    margin-right: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .form-container {
+        padding: 20px;
+    }
+
+    .form-title {
+        font-size: 24px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    textarea,
+    select {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .submit-btn {
+        font-size: 16px;
+    }
+}
+
+.maincon{
+    height: 800px;
+}
